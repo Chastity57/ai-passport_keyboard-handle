@@ -1,0 +1,13 @@
+Version: 1.1.0 (code 2)
+Build/signature: PASS (v2/v3)
+Device: Android 25113PN0EC; upgrade install and MainActivity/NFC page launch PASS.
+NFC: tag read on device; writable, 142-byte capacity, 121-byte target NDEF.
+Owner reports write/readback flow completed. Physical tap launch: owner confirms PASS (App opens and scans).
+Game: Shinku-Chen/ai-passport feature/port-shinuyakata at e4aac27c3b0f79a41b2b64efe9f2121c98fe19ca.
+Adaptation: 0.1.4-phone, cn.shinku.shinuyakata.
+Device: application-only flash on COM9 completed; esptool verified data hash.
+Actual partition table matches build; NVS, bootloader and partition table not written.
+BLE: phone discovered 4C:11:AE:32:E4:0A; app metadata and protocol handshake PASS.
+Serial: received remote OK click, UP long/release, OK long/release; heartbeats observed.
+No panic/abort in bounded runtime capture. Startup log was not captured.
+Owner acceptance: game visible, save visible, phone short/long/release behavior and NFC tap launch/scan all PASS. Owner reports all requested tests passed; physical-key coexistence and power/long-term testing were not independently observed.
